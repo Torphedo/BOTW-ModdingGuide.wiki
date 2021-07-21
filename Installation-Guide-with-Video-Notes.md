@@ -37,7 +37,7 @@ Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enabl
 
 -Depending on if you have a physical or digital copy of BOTW, this install process will be a bit different. If you have a physical copy, you'll need to follow the regular [Cemu dumping guide](https://cemu.cfw.guide/dumping-games), then install them as seen in the [game installation guide](https://cemu.cfw.guide/installing-games#games-updates-and-dlc).
 
-`This section would be really hard to do on video, since you can't screencap a Wii U. I'd recommend organizing a copy of your game into Base, Update, and DLC folders. Make sure to mention that the base game's folder doesn't have a letter on it (Base being `00050000`, Update being `0005000e`), and that the DLC has a folder named `0010\` inside `content\`.`
+`This section would be really hard to do on video, since you can't screencap a Wii U. I'd recommend organizing a copy of your game into Base, Update, and DLC folders. Make sure to mention that the base game's folder doesn't have a letter on it (Base being 00050000, Update being 0005000e), and that the DLC has a folder named 0010\ inside content\.`
 
 -If you bought BOTW on the eShop, follow Cemu's [online play guide](https://cemu.cfw.guide/online-play) to get Cemu working on Nintendo's official servers. Once this is done, go to `Tools > Download Manager`. Hit the connect button next to your account. After a little bit, you should see a list of every Wii U game you own on that account. You can download any of them by right clicking and pressing download.
 	
