@@ -24,7 +24,7 @@ Requirements:
 	
 -For this guide, I'll be using a Pro Controller, since it works the best, with the simplest setup. PS4 controllers can be used with [DS4Windows](https://ryochan7.github.io/ds4windows-site/) to get full motion and button control support. Dual JoyCons should work mostly the same as the Pro Controller, with some slight differences. Other controllers will generally work, but usually don't support motion control.
 
-`(It's probably a good idea to refer to [BSoD's video](https://youtu.be/Bw7qa94P0ls?t=723), since it goes over PS4 controllers)`
+`(It's probably a good idea to refer to `[BSoD's video](https://youtu.be/Bw7qa94P0ls?t=723)`, since it goes over PS4 controllers)`
 	
 -Connect your controller to your PC with a wire or Bluetooth. On Switch controllers, this is done by holding down the sync buttons until the lights come on, then pairing with the controller in your Bluetooth settings.
 	
