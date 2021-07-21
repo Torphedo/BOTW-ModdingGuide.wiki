@@ -1,1 +1,1 @@
-Welcome to the BOTW-ModdingGuide wiki!
+Welcome to the BOTW mod installation wiki! This is a place where I'm hosting text-based guides on installing mods for BOTW. A video guide should hopefully be added soon. I may also add a guide on modding the Switch version of the game. (On console only, Yuzu has too many issues right now)
