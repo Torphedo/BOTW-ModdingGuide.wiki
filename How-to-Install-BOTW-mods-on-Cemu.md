@@ -22,7 +22,7 @@ Requirements:
 	
 -Connect your controller to your PC with a wire or Bluetooth. On Switch controllers, this is done by holding down the sync buttons until the lights come on, then pairing with the controller in your Bluetooth settings.
 	
--Go to `Options > Inut settings`. Set the emulated controller to the Wii U GamePad. For Pro Controllers (and probably dual JoyCons), set the controller API to SDL. Otherwise, set it to XInput. Select the Pro Controller in the list (SDL), or the first one that appears (Xinput). Now click on the box for the A button, and press the corresponding buttons on your controllers to bind buttons. Click in the `<profile name>` box, enter a controller profile name, then hit Save and close the input configuration.
+-Go to `Options > Input settings`. Set the emulated controller to the Wii U GamePad. For Pro Controllers (and probably dual JoyCons), set the controller API to SDL. Otherwise, set it to XInput. Select the Pro Controller in the list (SDL), or the first one that appears (Xinput). Now click on the box for the A button, and press the corresponding buttons on your controllers to bind buttons. Click in the `<profile name>` box, enter a controller profile name, then hit Save and close the input configuration.
 	
 -If you have Cemuhook installed, motion controls on Pro Controllers (and probably dual JoyCons) should just work out of the box. For [DS4Windows](https://ryochan7.github.io/ds4windows-site/) or [BetterJoy](https://github.com/Davidobot/BetterJoy), hover over `Options > GamePad motion source > DSU1`, then set it to `By Slot`.
 Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enable motion control.
