@@ -10,3 +10,6 @@ Requirements:
 
 -After a little bit, the scan will finish, and you can use the memory editor.
 
+# Using the Memory Editor
+
+-The first and most basic thing you can do is changing Link's speed multiplier. On the right side of the UI, click on the `Amiibo\Speed` tab. In this section, there's a box labelled `Multiplier`. Change this to 3, then hit `Update`. The value will get updated in memory, and now Link will be moving at 3x speed.
