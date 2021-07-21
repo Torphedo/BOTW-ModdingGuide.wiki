@@ -2,7 +2,7 @@ Requirements:
 
 -[Cemu](http://cemu.info/index.html#download)
 
--[Cemuhook](https://cemuhook.sshnuke.net/)
+-[Cemuhook](https://cemuhook.sshnuke.net/#Downloads)
 
 -Wii U
 
