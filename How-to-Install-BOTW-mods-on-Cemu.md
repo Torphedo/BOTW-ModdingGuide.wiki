@@ -53,7 +53,7 @@ Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enabl
 
 -Open a command prompt anywhere (if you don't know how, just type `cmd` into Windows Search). Run `pip install bcml` (in normal cmd, NOT the python console). You should see a bunch of progress bars, and then a success message.
 
--Next, we'll create a shortcut for BCML. Search Python in Windows search, then right click and hit `Open file location` on `IDLE (Python 3.8 64-bit)`. Right click the shortcut it opens to, and click `Open file location` again. This should bring you to `pythonw.exe`. Right click the exe and hit `Create Shortcut`. Right click the shortcut you created, hit `Properties`, then add ` -m bcml` to the end of the text in the first box. Rename the shortcut to `BCML`, then drag it onto the taskbar to pin it. Now, you can use this shortcut to launch BCML.
+-To make a shortcut for BCML, search `pythonw.exe` in Windows search, and hit `Open file location`. Right click the exe and create a shortcut, then go into its properties. Add ` -m bcml` to the end of the text in the top box, then pin the shortcut to your taskbar. Now, you can use this shortcut to launch BCML.
 
 -Before I go over the final steps in BCML setup, it's a good time to cover some common misconceptions about BCML. BCML isn't actually loading the mods into the game, it's creating a pack of mods then sending them to Cemu to load. This means that you can close BCML as long as it's not in the middle of remerging or changing your mod list in any way. In order to merge multiple mods, it uses the game files you got from your console and edits copies of them as dictated by a mod. **This does NOT edit your original game files, you can uninstall mods whenever you want.**
 
