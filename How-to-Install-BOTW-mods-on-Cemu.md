@@ -4,9 +4,9 @@ Requirements:
 
 -[Cemuhook](https://cemuhook.sshnuke.net/#Downloads)
 
--Wii U
+-Wii U console
 
--Legally obtained Physical or Digital copy of BOTW for Wii U
+-Physical or Digital copy of BOTW for Wii U
 
 -[Python 3.8.10](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe) or [3.7.9](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) (3.9 doesn't work)
 	
@@ -62,6 +62,7 @@ Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enabl
 ![](https://user-images.githubusercontent.com/73564623/126426446-d7b9b54f-cf95-4721-b9e1-9bb56c7d9554.png)
 
 Now just set the language to whatever language your game will be in, and BCML's setup should be complete! When you boot the game, go into `Options > Graphics packs` and enable the pack named `BCML` (in the `Mods` dropdown). If you don't enable this, none of the mods installed in BCML will take effect.
+Note: If you don't see a BCML graphics pack, check to see if the launch game button (the triforce) works. If it does, your Cemu path is correct. Now try closing Cemu and rebooting BCML, and pressing the Remerge button (looks like a reload button). This *should* fix it.
 
 # Getting to know BCML
 
