@@ -12,8 +12,10 @@ Requirements:
 
 # Dumping the romFS
 
+-Make sure you use NXDumpTool by holding R while booting a game, NOT by opening it from the menu accessed via the Album.
+
 -If your copy is on a cartridge, you can dump it by putting in the cartridge, then selecting `Dump gamecard content` in NXDumpTool. From here, go down to `RomFS options`. Go down to `Use update/DLC`, and select the Update. On the Switch version, the base game and the update's romFS are merged. The largest file in the game is a bit under 150MB, so it doesn't matter whether you enable FAT32 support or not. In summary, leave both options disabled, use the update, then press `RomFS section data dump`. 
 
--To dump the DLC with a physical copy of BOTW, go back to the main menu of NXDumpTool. Select `Dump installed SD card / eMMC content`. Because it's a physical copy (the base game isn't on the SD card or NAND), the update and DLC are considered "orphan" titles. To show these, press Y. The update has already been dumped, so you just need to dump the DLCs. Dump it the same way as the Base game/update (`RomFS options > RomFS section data dump`).
+-To dump the DLC with a physical copy of BOTW, go back to the main menu of NXDumpTool. Select `Dump installed SD card / eMMC content`. Because it's a physical copy (the base game isn't on the SD card or NAND), the DLC is considered an "orphan" title. To show these, press Y. The update has already been dumped, so you just need to dump the DLCs. Dump it the same way as the Base game/update (`RomFS options > RomFS section data dump`).
 
--If you have a digital copy, 
+-If you have a digital copy, go into `Dump installed SD card / eMMC content`, then select BotW. Go down to `Use update/DLC`, then select the update and press `RomFS section data dump`. When it finishes, do the same thing but select the first DLC. Once that finishes, dump the 2nd DLC.
