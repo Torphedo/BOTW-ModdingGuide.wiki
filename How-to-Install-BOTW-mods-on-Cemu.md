@@ -14,9 +14,7 @@ Requirements:
 	
 # Basic Cemu Setup
 
--Run [this](https://github.com/Torphedo/BOTW-ModdingGuide/releases/download/1.0/BotW-setup.bat) batch script. This will automatically install Cemu, plus BCML and its requirements for later.
-	
--Download [Cemuhook](https://cemuhook.sshnuke.net/#Downloads) and extract it into Cemu's folder.
+-Run [this](https://github.com/Torphedo/BOTW-ModdingGuide/releases/download/1.0/BotW-setup.bat) batch script. This will automatically install Cemu and Cemuhook, plus BCML and its requirements for later.
 	
 # Controller Setup
 	
