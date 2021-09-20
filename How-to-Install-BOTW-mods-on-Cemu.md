@@ -1,5 +1,7 @@
 Requirements:
 
+-64-bit PC
+
 -[Cemu](http://cemu.info/index.html#download)
 
 -[Cemuhook](https://cemuhook.sshnuke.net/#Downloads)
@@ -11,10 +13,10 @@ Requirements:
 -[Python 3.8.10](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe) or [3.7.9](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) (3.9 doesn't work)
 	
 # Basic Cemu Setup
+
+-Run [this](https://github.com/Torphedo/BOTW-ModdingGuide/releases/download/1.0/BotW-setup.bat) batch script. This will automatically install Cemu, plus BCML and its requirements for later.
 	
--Download [Cemu](http://cemu.info/index.html#download). Unzip, then download [Cemuhook](https://cemuhook.sshnuke.net/#Downloads) and extract it into Cemu's folder.
-	
--Run Cemu. Don't fill in the optional filepaths, just press `Download latest community graphics packs`. Press `Next`, then `Close`. If Cemuhook was installed right, there will be a bar on the bottom of the Cemu window asking you to download shared fonts. Click download.
+-Download [Cemuhook](https://cemuhook.sshnuke.net/#Downloads) and extract it into Cemu's folder.
 	
 # Controller Setup
 	
@@ -49,9 +51,7 @@ Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enabl
 	
 # [BCML](https://github.com/NiceneNerd/BCML) Setup
 
--BCML requires Python [3.8.10](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe) or [3.7.9](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and the [x64 Visual C++ redistributable](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads#section-2). When you open the Python installer, there will be a checkbox that says `Add Python to PATH`. You MUST check this box, or else BCML can't be installed. From here, continue as normal, and install the x64 Visual C++ redistributable.
-
--Open a command prompt anywhere (if you don't know how, just type `cmd` into Windows Search). Run `pip install bcml` (in normal cmd, NOT the python console). If you run it in the python console, it will give you a syntax error. If it says that pip is not a recognized command, this usually means you didn't add Python to PATH, so go back and re-install it. You should see a bunch of progress bars, and then a success message.
+-If you chose not to use the batch script in the beginning of the guide, use [this](https://github.com/Torphedo/BOTW-ModdingGuide/releases/download/1.0/BCML-only.bat) one, or follow [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Manual-BCML-Install) guide on manual installation. Once installed, you can run `bcml` in cmd, or run [this](https://cdn.discordapp.com/attachments/600679859773243404/889296685640060928/launch-bcml.bat) script (literally 4 bytes, just runs the command for you).
 
 -Next, we'll create a shortcut for BCML. Search Python in Windows search, then right click and hit `Open file location` on `IDLE (Python 3.8 64-bit)`. Right click the shortcut it opens to, and click `Open file location` again. This should bring you to `pythonw.exe`. Right click the exe and hit `Create Shortcut`. Right click the shortcut you created, hit `Properties`, then add ` -m bcml` to the end of the text in the first box. Rename the shortcut to `BCML`, then drag it onto the taskbar to pin it. Now, you can use this shortcut to launch BCML.
 
