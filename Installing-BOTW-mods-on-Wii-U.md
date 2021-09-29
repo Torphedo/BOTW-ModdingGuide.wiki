@@ -28,25 +28,22 @@ BCML is now set up!
 
 SDCafiine is a Wii U homebrew program that will load modded game files from your SD card. The classic version has a history of serious stability problems, as the program eventually unloads from memory, and game files begin to revert to their unmodded state. An alternative version designed for the Wii U Plugin System (WUPS) is much more stable and does not usually unload, so we'll be using that one.
 
-    -Download the latest nightly release of the Wii U Plugin Loader from [here](https://github.com/Maschell/WiiUPluginLoader/releases).
-    -Extract the contents of the .zip into the root of your SD card.
-    -Download the latest WUPS nightly of SDCafiine from [here](https://github.com/Maschell/SDCafiine/releases/tag/SDCafiine-WUPS-v1.4-nightly-67aa461).
-    -Extract the contents of the .zip into the root of your SD card.
-    -Create a new folder in the root of your SD Card, named sdcafiine.
-    -Within that folder, create a new folder with the name of your game's Title ID. This varies based on your region.
-         -Japan: `00050000101C9300`
-         -US:    `00050000101C9400`
-         -EU:    `00050000101C9500`
-    Within that folder, create a folder named `BCML`. This is where your BCML mod files will go.
-    Click the export button in BCML (next to the red `Uninstall all mods` button), and select a location to save the zip file.
-    Extract the `content` folder from the zip into the `BCML` folder you made on your SD card.
+-Download the latest nightly release of the Wii U Plugin Loader and SDCafiine from [here](https://github.com/Maschell/WiiUPluginLoader/releases) and [here](https://github.com/Maschell/SDCafiine/releases/tag/SDCafiine-WUPS-v1.4-nightly-67aa461) respectively. Extract both into the root of your SD card.
+
+-Create a new folder in the root of your SD Card, named sdcafiine.
+
+-Within that folder, create a new folder with the name of your game's Title ID. This varies based on your region.
+
+     Japan: 00050000101C9300
+     US:    00050000101C9400
+     EU:    00050000101C9500
+Click the export button in BCML (next to the red `Uninstall all mods` button), and select a location to save the zip file.
+Within that TitleID folder, create a `BCML` folder, then extract the `content` folder from the zip into it.
 
 To enable mods:
 
-    Run the Wii U Plugin Loader option from the Homebrew Launcher
-    Tick the SDCafiine plugin on and press + to Apply Patches.
-    Back at the Wii U menu, launch BOTW.
-    The BCML modpack will be loaded automatically
+Run the Wii U Plugin Loader option from the Homebrew Launcher, then tick the SDCafiine plugin on and press + to Apply Patches. Go back to the
+Wii U home menu, and launch BOTW. The mods should be loaded automatically.
 
 # Getting to know BCML
 
