@@ -17,7 +17,7 @@ Requirements:
 -Note: In order to merge multiple mods, it uses the game files you got from your console and edits copies of them as dictated by a mod.
 **This does NOT edit your original game files, you can uninstall mods whenever you want.**
 
--Since you're not using Cemu, check the `Use BCML without a Cemu installation` box. Next, BCML needs the filepaths for BOTW's base game, update, and DLC folders. Your filepaths should look something like this:
+-Since you're not using Cemu, check the `Use BCML without a Cemu installation` box. Next, BCML needs the filepaths for BOTW's base game, update, and DLC folders. Your filepaths should look something like this, but with your Dumpling folder:
 
 ![](https://user-images.githubusercontent.com/73564623/135193574-c2ad76d8-b62b-468b-a533-ab22872a2623.png)
 
