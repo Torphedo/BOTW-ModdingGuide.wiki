@@ -19,7 +19,7 @@ Requirements:
 
 -Since you're not using Cemu, check the `Use BCML without a Cemu installation` box. Next, BCML needs the filepaths for BOTW's base game, update, and DLC folders. Your filepaths should look something like this, but with your Dumpling folder:
 
-![](https://user-images.githubusercontent.com/73564623/135193574-c2ad76d8-b62b-468b-a533-ab22872a2623.png)
+![](https://user-images.githubusercontent.com/73564623/135525756-9070a064-bed9-47d9-bece-c8a14be5dcfa.png)
 
 Make sure to set BCML's language to the language your game is in. If you don't do this, no modded items or quests will have any text at all.
 BCML is now set up!
