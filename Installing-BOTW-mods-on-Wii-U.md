@@ -38,7 +38,7 @@ SDCafiine is a Wii U homebrew program that will load modded game files from your
      US:    00050000101C9400
      EU:    00050000101C9500
 Click the export button in BCML (next to the red `Uninstall all mods` button), and select a location to save the zip file.
-Within that TitleID folder, create a `BCML` folder, then extract the `content` folder from the zip into it.
+Within that TitleID folder, create a `BCML` folder, then extract everything in the zip into it.
 
 To enable mods:
 
