@@ -2,10 +2,6 @@ Requirements:
 
 -64-bit PC
 
--[Cemu](http://cemu.info/index.html#download)
-
--[Cemuhook](https://cemuhook.sshnuke.net/#Downloads)
-
 -Wii U console
 
 -Physical or Digital copy of BOTW for Wii U
