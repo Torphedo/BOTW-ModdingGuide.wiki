@@ -8,7 +8,7 @@ Prerequisites:
 
 # Cemu & Controller Setup
 
-If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-mods-on-Cemu#bcml-setup) section, and follow the Wii U console instructions
+If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-Mods#bcml-setup) section, and follow the Wii U console instructions
 
 Download [Cemu](https://cemu.info/api/cemu_latest.php), click `Download community graphics packs` on the first screen, then press `Next` and hit `Configure input` to start controller setup.
 
@@ -99,7 +99,7 @@ Within that TitleID folder, create a `BCML` folder, then extract everything in t
 To enable mods:
 
 Run the Wii U Plugin Loader option from the Homebrew Launcher, then tick the SDCafiine plugin on and press + to Apply Patches. Go back to the
-Wii U home menu, and launch BOTW. The mods should be loaded automatically. Click [here](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-mods-on-Cemu#getting-to-know-bcml) to skip to the next section of the guide that applies to console users.
+Wii U home menu, and launch BOTW. The mods should be loaded automatically. Click [here](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-Mods#getting-to-know-bcml) to skip to the next section of the guide that applies to console users.
 
 -----
 
