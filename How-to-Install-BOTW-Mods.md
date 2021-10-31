@@ -8,7 +8,7 @@ Prerequisites:
 
 # Cemu & Controller Setup
 
-If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-Mods#wii-u-console-installation) section, and follow the Wii U console instructions.
+If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-Mods#bcml-setup) section, and follow the Wii U console instructions.
 
 Download [Cemu](https://cemu.info/api/cemu_latest.php), click `Download community graphics packs` on the first screen, then press `Next` and hit `Configure input` to start controller setup.
 
