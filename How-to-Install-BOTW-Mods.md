@@ -101,7 +101,7 @@ Open a command prompt anywhere (if you don't know how, just type cmd into Window
 
 </details>
 
-# Wii U Console Installation
+## Wii U Console Installation
 
 Follow [Cemu's dumping guide](https://cemu.cfw.guide/dumping-games) to dump your Wii U copy from the console. It was written with Cemu in mind, but it still works perfectly for modding on console. Once Dumpling is done, copy the Dumpling folder from your SD card to your PC.
 
@@ -115,7 +115,7 @@ Note: In order to merge multiple mods, BCML uses the game files you got from you
 Make sure to set BCML's language to the language your game is in. If you don't do this, no modded items or quests will have any text at all.
 BCML is now set up!
 
-## Setting up WUPS SDCafiine
+### Setting up WUPS SDCafiine
 
 SDCafiine is a Wii U homebrew program that will load modded game files from your SD card. The classic version has a history of serious stability problems, as the program eventually unloads from memory, and game files begin to revert to their unmodded state. An alternative version designed for the Wii U Plugin System (WUPS) is much more stable and does not usually unload, so we'll be using that one.
 
