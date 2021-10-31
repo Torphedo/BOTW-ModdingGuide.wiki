@@ -8,6 +8,8 @@ Prerequisites:
 
 # Cemu & Controller Setup
 
+If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-mods-on-Cemu#bcml-setup) section, and follow the Wii U console instructions
+
 Download [Cemu](https://cemu.info/api/cemu_latest.php), click `Download community graphics packs` on the first screen, then press `Next` and hit `Configure input` to start controller setup.
 
 ![ ](https://user-images.githubusercontent.com/73564623/139563246-d4c1205d-73c1-4e4a-9d96-d74c7625bb66.png)
@@ -56,6 +58,48 @@ Now install the [x64 Visual C++ redistributable](https://aka.ms/vs/16/release/vc
 
 Open a command prompt anywhere (if you don't know how, just type cmd into Windows Search). Run `pip install bcml` (in the normal cmd prompt, NOT the python console). If you run it in the python console, it will give you a syntax error. If it says that pip is not a recognized command, this usually means you didn't add Python to PATH, so go back and re-install it. You should see a bunch of progress bars, and then a success message. If it throws lots of errors, make sure you don't have Python 3.9.
 
+-----
+
+</details>
+
+<details>
+<summary>For Wii U console instructions, click this dropdown.</summary>
+<br>
+
+# Wii U Console Installation
+
+Follow [Cemu's dumping guide](https://cemu.cfw.guide/dumping-games) to dump your Wii U copy from the console. It was written with Cemu in mind, but it still works perfectly for modding on console. Once Dumpling is done, copy the Dumpling folder from your SD card to your PC.
+
+Note: In order to merge multiple mods, BCML uses the game files you got from your console and edits copies of them as dictated by a mod.
+**This does NOT edit your original game files, you can uninstall mods whenever you want.**
+
+-Since you're not using Cemu, check the `Use BCML without a Cemu installation` box. Next, BCML needs the filepaths for BOTW's base game, update, and DLC folders. Your filepaths should look something like this:
+
+![](https://user-images.githubusercontent.com/73564623/135525756-9070a064-bed9-47d9-bece-c8a14be5dcfa.png)
+
+Make sure to set BCML's language to the language your game is in. If you don't do this, no modded items or quests will have any text at all.
+BCML is now set up!
+
+## Setting up WUPS SDCafiine
+
+SDCafiine is a Wii U homebrew program that will load modded game files from your SD card. The classic version has a history of serious stability problems, as the program eventually unloads from memory, and game files begin to revert to their unmodded state. An alternative version designed for the Wii U Plugin System (WUPS) is much more stable and does not usually unload, so we'll be using that one.
+
+Download the latest nightly release of the Wii U Plugin Loader and SDCafiine from [here](https://github.com/Maschell/WiiUPluginLoader/releases) and [here](https://github.com/Maschell/SDCafiine/releases/tag/SDCafiine-WUPS-v1.4-nightly-67aa461) respectively. Extract both into the root of your SD card.
+
+Create a new folder in the root of your SD Card, named `sdcafiine`.
+
+Within that folder, create a new folder with the name of your game's Title ID. This varies based on your region.
+
+     Japan: 00050000101C9300
+     US:    00050000101C9400
+     EU:    00050000101C9500
+Click the export button in BCML (next to the red `Uninstall all mods` button), and select a location to save the zip file.
+Within that TitleID folder, create a `BCML` folder, then extract everything in the zip into it.
+
+To enable mods:
+
+Run the Wii U Plugin Loader option from the Homebrew Launcher, then tick the SDCafiine plugin on and press + to Apply Patches. Go back to the
+Wii U home menu, and launch BOTW. The mods should be loaded automatically. Click [here](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-mods-on-Cemu#getting-to-know-bcml) to skip to the next section of the guide that applies to console users.
 -----
 
 </details>
