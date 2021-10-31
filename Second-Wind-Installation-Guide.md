@@ -62,22 +62,22 @@ Open a command prompt anywhere (if you don't know how, just type cmd into Window
 
 </details>
 
-Before I go over the final steps in BCML setup, it's a good time to cover some common misconceptions about BCML. BCML isn't actually loading the mods into the game, it's creating a pack of mods then sending them to Cemu to load. This means that you can close BCML as long as it's not in the middle of remerging or changing your mod list in any way. In order to merge multiple mods, it uses the game files you got from your console and edits copies of them as dictated by a mod. **This does NOT edit your original game files, you can uninstall mods whenever you want.**
+Before I go over the final steps in BCML setup, it's a good time to cover some common misconceptions about BCML. BCML isn't actually loading Second Wind into the game, it's creating a pack of mods then sending them to Cemu/SDCafiine to load. This means that you can close BCML as long as it's not in the middle of remerging or changing your mod list in any way. In order to merge multiple mods, it uses the game files you got from your console and edits copies of them as dictated by a mod. **This does NOT edit your original game files, you can uninstall mods whenever you want.**
 
-To install mods, BCML needs the filepaths for BOTW's base game, update, and DLC folders. If you installed BOTW normally like it says earlier in this guide, you can use these filepaths:  
+To install Second Wind, BCML needs the filepaths for BOTW's base game, update, and DLC folders. If you installed BOTW normally like it says earlier in this guide, you can use these filepaths:  
 
 Cemu folder: The folder that contains `Cemu.exe`    
 Base: `[Cemu folder]\mlc01\usr\title\00050000\101c9400\content`     
 Update: `[Cemu folder]\mlc01\usr\title\0005000e\101c9400\content`      
 DLC: `[Cemu folder]\mlc01\usr\title\0005000c\101c9400\content\0010`    
 
-Note: If you have a EU or Japanese copy, change `101c9400` to `101c9500` or `101c9300`, respectively.
+Note: If you have a EU or Japanese copy, change `101c9400` to `101c9500` or `101c9300`, respectively. Second Wind works with any game region, as long as you set the language setting correctly.
 
 At this point, your filepaths should look something like this:
 
 ![](https://user-images.githubusercontent.com/73564623/126426446-d7b9b54f-cf95-4721-b9e1-9bb56c7d9554.png)
 
-Now just set the language to whatever language your game will be in, and BCML's setup should be complete!
+Now just set the language to whatever language your game will be in, and BCML's setup should be complete! (This step is *VERY* important. If you set the language wrong, none of Second Wind's items/quests will have text, and they'll just be empty boxes. The mod's text is all in English, but works fine when using other languages (e.g. your game is in French, but Second Wind's text will still be English). Translations are planned, but not until all the text is final.
 Note: If you don't see a BCML graphics pack, check to see if the launch game button (the triforce) works. If it does, your Cemu path is correct. Now close Cemu and BCML, press the Remerge button in BCML (looks like a reload button), and re-open Cemu. This will fix the issue in almost all cases. Since you're using Cemu, you can [skip past the Wii U section](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-Mods#important-info-about-second-wind).
 
 # Modding on Wii U
