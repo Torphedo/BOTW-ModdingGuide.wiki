@@ -94,12 +94,13 @@ Within that folder, create a new folder with the name of your game's Title ID. T
      US:    00050000101C9400
      EU:    00050000101C9500
 Click the export button in BCML (next to the red `Uninstall all mods` button), and select a location to save the zip file.
-Within that TitleID folder, create a `BCML` folder, then extract everything in the zip into it.
+Within that TitleID folder, create a `BCML` folder, then extract everything in the zip into it.    
 
 To enable mods:
 
 Run the Wii U Plugin Loader option from the Homebrew Launcher, then tick the SDCafiine plugin on and press + to Apply Patches. Go back to the
 Wii U home menu, and launch BOTW. The mods should be loaded automatically. Click [here](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/How-to-Install-BOTW-mods-on-Cemu#getting-to-know-bcml) to skip to the next section of the guide that applies to console users.
+
 -----
 
 </details>
