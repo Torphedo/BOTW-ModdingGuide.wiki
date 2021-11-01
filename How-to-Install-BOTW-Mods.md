@@ -64,7 +64,7 @@ Open a command prompt anywhere (if you don't know how, just type cmd into Window
 
 Before I go over the final steps in BCML setup, it's a good time to cover some common misconceptions about BCML. BCML isn't actually loading the mods into the game, it's creating a pack of mods then sending them to Cemu to load. This means that you can close BCML as long as it's not in the middle of remerging or changing your mod list in any way. In order to merge multiple mods, it uses the game files you got from your console and edits copies of them as dictated by a mod. **This does NOT edit your original game files, you can uninstall mods whenever you want.**
 
-To install mods, BCML needs the filepaths for BOTW's base game, update, and DLC folders. If you installed BOTW normally like it says earlier in this guide, you can use these filepaths:  
+To install mods, BCML needs the filepaths for BOTW's base game, update, and DLC folders. If you installed BOTW to Cemu's MLC (not using a games folder), you can use these filepaths:  
 
 Cemu folder: The folder that contains `Cemu.exe`    
 Base: `[Cemu folder]\mlc01\usr\title\00050000\101c9400\content`     
