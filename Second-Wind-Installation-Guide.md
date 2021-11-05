@@ -168,5 +168,7 @@ A: The BOTW engine will remove anything it doesn't recognize the next time you s
 Q: I don't have any modded text! What went wrong?               
 A: Go into BCML, make sure the language setting matches your game, then hit save and press the `Remerge` button.
 
+If you still have questions, check the `#faq` channel on the Second Wind discord or ask us directly.
+
 All mods for BOTW are posted on [Gamebanana](https://gamebanana.com/games/5866). Any mods in the `.bnp`
 (or `.zip`) format will have an option for `1-Click Install`. When you click it, it'll download the mod right into BCML and then bring up a prompt to install it. The only problem is that there's no download progress bar, and some mods can be massive. There's also an integrated Gamebanana tab in BCML, although it can be slow. Personally, I'd recommend using the download button and saving the mod file for anything above about 10-15MB. Assuming everything is set up correctly, it should be applied the next time you boot up the game. If you need any more info, refer to the BCML help.
