@@ -141,10 +141,18 @@ Wii U home menu, and launch BOTW. The mods should be loaded automatically.
 
 Now that you're all set up with BCML, download and install the 2 Second Wind BNP files from [this page](https://github.com/CEObrainz/Second-Wind/releases). (Install the BNPs by pressing the `+` in the bottom right of BCML, then pressing `Browse` and selecting the 2 BNPs you downloaded)
 
-You may get frequent "panic moons" (Blood Moons that come suddenly, and can happen even in the day) or crashing while using Second Wind, especially near large modded structures. The short explanation is that the current method of generating collision takes far more memory than vanilla structures do, and there's not really a better method. The game has *very* limited memory, so whenever it runs critically low, it will trigger a blood moon to try to recover.    
+### Blood Moons
 
-In this case, the blood moon doesn't help the problem, and so the game will just continuously trigger them. If you're on Cemu, you can alleviate it slightly by enabling the `Extended Memory` graphics pack in the `Mods` section. If you're on console, there's basically nothing you can do about it.   
-Note: Cemu users can also install [this BNP](https://cdn.discordapp.com/attachments/878258069547667496/888614497525325924/GanonSleeps.bnp) and enable the `No Panic Moons` graphics pack, although that has a chance of causing crashes.     
+You may get frequent "panic moons" (Blood Moons that come suddenly, and ignore the time of day) or crashing while using Second Wind, especially near large modded structures. Long story short, the current tools to generate collisions are imperfect, and end up taking much more memory than vanilla files. The game has *very* limited memory, so whenever it runs critically low, it will trigger a blood moon to try to recover.
+
+In this case, the blood moon doesn't actually help, and so the game will sometimes just continuously trigger them. If you're on Cemu, you can alleviate it slightly by enabling the `Extended Memory` graphics pack in the `Mods` section. If you're on console, there's basically nothing you can do about it.   
+Note: Cemu users can also install [this BNP](https://cdn.discordapp.com/attachments/878258069547667496/888614497525325924/GanonSleeps.bnp) and enable the `No Panic Moons` graphics pack, although that has a chance of causing crashes.
+
+### Issues in Shrines
+If you run into issues with shrine puzzles (e.g. planks not moving in flowing water), try switching FPS++ to 30 FPS mode, and disabling the `Draw Distance` graphics pack. If you're getting full-on crashes or softlocks when entering a shrine, try disabling player or animation mods like Zelda's Ballad, Linkle, and Girly Animations. These mods can cause issues with custom physics, but the exact cause is unknown.
+
+### Mod Compatability
+Some mods conflict with Second Wind, and you can find a list of common conflicts on [this](https://secondwind.fandom.com/wiki/Mod_Compatibility) wiki page.
 
 All mods for BOTW are posted on [Gamebanana](https://gamebanana.com/games/5866). Any mods in the `.bnp`
 (or `.zip`) format will have an option for `1-Click Install`. When you click it, it'll download the mod right into BCML and then bring up a prompt to install it. The only problem is that there's no download progress bar, and some mods can be massive. There's also an integrated Gamebanana tab in BCML, although it can be slow. Personally, I'd recommend using the download button and saving the mod file for anything above about 10-15MB. Assuming everything is set up correctly, it should be applied the next time you boot up the game. If you need any more info, refer to the BCML help.
