@@ -156,16 +156,16 @@ Some mods conflict with Second Wind, and you can find a list of common conflicts
 
 ### FAQ
 
-Q: Is this available for Switch?
+Q: Is this available for Switch?      
 A: No, but a port is planned when the current goals are done. (This will be a long ways off)
 
-Q: Is this available in my language?
+Q: Is this available in my language?          
 A: No, but translations are planned for the same time as Switch porting. You can still use the mod in any game language, but the text for Second Wind's items will remain in English.
 
-Q: What happens to my modded items/quests if I uninstall the mod?
+Q: What happens to my modded items/quests if I uninstall the mod?              
 A: The BOTW engine will remove anything it doesn't recognize the next time you save. If you uninstall and re-install, you can just load any save that you made while the mod was installed.
 
-Q: I don't have any modded text! What went wrong?
+Q: I don't have any modded text! What went wrong?               
 A: Go into BCML, make sure the language setting matches your game, then hit save and press the `Remerge` button.
 
 All mods for BOTW are posted on [Gamebanana](https://gamebanana.com/games/5866). Any mods in the `.bnp`
