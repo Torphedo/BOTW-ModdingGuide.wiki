@@ -29,3 +29,5 @@ If you have a digital copy, go into `Dump installed SD card / eMMC content`, the
 -----
 
 </details>
+
+More dumping methods coming soon
