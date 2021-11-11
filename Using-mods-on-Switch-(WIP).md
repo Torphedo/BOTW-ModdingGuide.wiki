@@ -17,7 +17,8 @@ Download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/down
 <br>
 
 ### Dumping a physical copy
-Put in the cartridge, then select `Dump gamecard content` in NXDumpTool and go down to `RomFS options`. Go down to `Use update/DLC`, and select the Update. The largest file in the game is just under 150MB, so it doesn't matter whether you enable FAT32 support or not. In summary, leave both options disabled, use the update, then press `RomFS section data dump`. This will take a while, have some coffee or watch TV for a bit.
+Put in the cartridge, then select `Dump gamecard content` in NXDumpTool and go down to `RomFS options`. Go down to `Use update/DLC`, and select the Update. Note: If you have an eMMC and game cart update option, select the eMMC option. Also, you don't need to dump the base after dumping the update in this way, because the dump includes both.
+The largest file in the game is just under 150MB, so it doesn't matter whether you enable FAT32 support or not. In summary, leave both options disabled, use the update, then press `RomFS section data dump`. This will take a while, have some coffee or watch TV for a bit.
 
 Go back to the main menu of NXDumpTool and select `Dump installed SD card / eMMC content`. Because it's a physical copy (the base game isn't on the SD card or NAND), the DLC is considered an "orphan" title. To show these, press Y. The update has already been dumped, so you just need to dump the DLCs. Dump it the same way as the Base game/update (`RomFS options > RomFS section data dump`). Don't be alarmed if the DLC dumps seem abnormally fast, this is normal. One of the "DLCs" listed is literally 1 text file to update the version number in-game.
 
