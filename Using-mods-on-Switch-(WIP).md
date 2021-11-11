@@ -8,7 +8,8 @@ The first step to using BCML for Switch is to dump the romFS of the game, which 
 
 ## Dumping the romFS
 
--If you haven't already, download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.14/nxdumptool.nro) and place the NRO file in the `switch\` folder on your SD card. Hold R while booting any game to load the homebrew menu, then launch NXDumpTool.
+Download the latest `Lockpick_RCM.bin` from [GitHub](https://github.com/shchmue/Lockpick_RCM/releases). Either place it on your SD card at `bootloader\payloads` then select it in Hekate's payloads menu, or inject it with a tool like TegraRcmGUI (like you would the Hekate payload). Press `POWER` to select the `Dump from SysNAND` option. Reboot to Hekate, or reboot to RCM and inject Hekate.
+Download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.14/nxdumptool.nro) and place the NRO file in the `switch\` folder on your SD card. Hold R while booting any game to load the homebrew menu, then launch NXDumpTool.
 
 <details>
 <summary>If you want to dump it directly on your Switch, click this dropdown. This is generally the slowest method.</summary>
