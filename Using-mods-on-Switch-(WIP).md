@@ -46,12 +46,18 @@ Go back, and select either DLC. Start the dump using the same settings, and then
 
 ### Dumping a digital copy
 
-If you have a digital copy, go into `Dump installed SD card / eMMC content`, then select BotW. Select `Nintendo Submission Package (NSP) dump`, then `Dump base application NSP`. Set every option to `Yes` (Some of these might not be necessary, but I found this to be the most consistent), and disable FAT32 support if your card isn't FAT32. Repeat with the update NSP.
+If you have a digital copy, go into `Dump installed SD card / eMMC content`, then select BotW. Select `Nintendo Submission Package (NSP) dump`, then `Dump base application NSP`. Set every option to `Yes` (Some of these might not be necessary, but I found this to be the most consistent), and disable FAT32 support if your card isn't FAT32. Repeat with the update and DLC NSP (For the DLC, select the same option both times, but change the `DLC to dump` option).
 
 ### Extracting romFS on PC
 
-Mount your SD card from Hekate by plugging your Switch into your PC and going to `Tools > USB Tools > SD Card`, or plug the SD card directly into your PC. Go into `switch/nxdumptool/NSP` and copy all the BOTW dumps onto your PC, and do the same for the XCI dump in `switch/nxdumptool/XCI` if you dumped from a cartridge. Install [Yuzu](https://github.com/yuzu-emu/liftinstall/releases/download/1.8/yuzu_install.exe), then copy `prod.keys` and `title.keys` from the `switch` folder on your SD card to `%appdata%\yuzu\keys` (You can put this into windows search or file explorer to get to the folder). Open Yuzu, and double-click to add a game directory, then select whatever folder you copied your NSP and XCI dumps to. Go to `File > Install files to NAND` and select the Update and DLC files. Right click BOTW, and go to `Dump RomFS > Dump RomFS` (no, that's not a typo). Leave it on the `Base` option, and dump (counterintuitively, this will also dump the update). Repeat with DLC 1 and 2.
+Mount your SD card from Hekate by plugging your Switch into your PC and going to `Tools > USB Tools > SD Card`, or plug the SD card directly into your PC. Go into `switch/nxdumptool/NSP` and copy all the BOTW dumps onto your PC, and do the same for the XCI dump in `switch/nxdumptool/XCI` if you dumped from a cartridge.    
+
+Install [Yuzu](https://github.com/yuzu-emu/liftinstall/releases/download/1.8/yuzu_install.exe), then copy `prod.keys` and `title.keys` from the `switch` folder on your SD card to `%appdata%\yuzu\keys` (You can put this into windows search or file explorer to get to the folder).  
+  
+Open Yuzu, and double-click to add a game directory, then select whatever folder you copied your NSP and XCI dumps to. Go to `File > Install files to NAND` and select the Update and DLC files. Right click BOTW, and go to `Dump RomFS > Dump RomFS` (no, that's not a typo). Leave it on the `Base` option (counterintuitively, this will also dump the update), and start the dump. Repeat with DLC 1 and 2.
 
 </details>
 
-More dumping methods coming soon
+
+
+BCML instructions coming soon
