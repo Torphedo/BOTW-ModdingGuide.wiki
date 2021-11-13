@@ -1,3 +1,6 @@
+Guide up-to-date as of: November 13 2021
+
+
 Requirements:
 
 Homebrewed Switch
