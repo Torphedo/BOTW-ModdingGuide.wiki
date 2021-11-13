@@ -54,6 +54,7 @@ If you have a digital copy, go into `Dump installed SD card / eMMC content`, the
 ### Extracting romFS on PC
 
 Mount your SD card from Hekate by plugging your Switch into your PC and going to `Tools > USB Tools > SD Card`, or plug the SD card directly into your PC. Go into `switch/nxdumptool/NSP` and copy all the BOTW dumps onto your PC, and do the same for the XCI dump in `switch/nxdumptool/XCI` if you dumped from a cartridge.    
+If you dumped with FAT32 support, download [NXDumpMerger](https://github.com/emiyl/nxDumpMerger/releases/download/v1.0.0/nxDumpMerger_Windows.exe), and pick the first split dump file. Hit `Merge Dump`, then wait. Once the dump has been merged into a single file, you can delete the split dump files.
 
 Install [Yuzu](https://github.com/yuzu-emu/liftinstall/releases/download/1.8/yuzu_install.exe), then copy `prod.keys` and `title.keys` from the `switch` folder on your SD card to `%appdata%\yuzu\keys` (You can put this into windows search or file explorer to get to the folder).  
   
