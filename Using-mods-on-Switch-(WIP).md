@@ -16,7 +16,7 @@ Download the latest `Lockpick_RCM.bin` from [GitHub](https://github.com/shchmue/
 Download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.14/nxdumptool.nro) and place the NRO file in the `switch\` folder on your SD card. Hold R while booting Breath of the Wild to load the homebrew menu, then launch NXDumpTool.
 
 <details>
-<summary>If you want to dump it directly on your Switch, click this dropdown. This is generally the slowest method.</summary>
+<summary>If you want to dump it directly on your Switch, click this dropdown. This is usually slower.</summary>
 <br>
 
 ### Dumping a physical copy
@@ -34,7 +34,7 @@ If you have a digital copy, go into `Dump installed SD card / eMMC content`, the
 </details>
 
 <details>
-<summary>To dump the ROM then extract it on PC, click this dropdown. This is usually much faster, as long as you have a PC that's not exceptionally old.</summary>
+<summary>To dump the ROM then extract it on PC, click this dropdown. This is usually faster, as long as you have a PC that's not exceptionally old.</summary>
 <br>
 
 ### Dumping a physical copy
