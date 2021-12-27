@@ -27,9 +27,9 @@ Note: You may need to turn on the motion server in BetterJoy/DS4Windows to enabl
 
 Depending on if you have a physical or digital copy of BOTW, this install process will be a bit different. If you have a physical copy, you'll need to follow the regular [Cemu dumping guide](https://cemu.cfw.guide/dumping-games), then install them as seen in the [game installation guide](https://cemu.cfw.guide/installing-games#games-updates-and-dlc).
 
-If you bought BOTW on the eShop, follow Cemu's [online play guide](https://cemu.cfw.guide/online-play) to get Cemu working on Nintendo's official servers. Once this is done, go to `Tools > Download Manager`. Hit the connect button next to your account. After a little bit, you should see a list of every Wii U game you own on that account. You can download any of them by right clicking and pressing download.
+If you bought BOTW on the eShop, follow Cemu's [online play guide](https://cemu.cfw.guide/online-play) to get Cemu connected to Nintendo's official servers. Once this is done, go to `Tools > Download Manager`. Hit the connect button next to your account. After a little bit, you should see a list of every Wii U game you own on that account. You can download any of them by right clicking and pressing download. Download the BOTW base game, then the update, then the DLC.
 	
-At the time of writing (November 7 2021), Cemu is unable to download BOTW's DLC properly. It's fixed in beta builds, but the fix isn't public yet. Until it's fully supported, you'll have to dump it from your console. For this, refer back to the [game dumping guide](https://cemu.cfw.guide/dumping-games). Once dumped, you can install the DLC by following the steps in the [title installation guide](https://cemu.cfw.guide/installing-games#games-updates-and-dlc). If for whatever reason you can't download your digital copy through Cemu, fall back to following the [dumping guide](https://cemu.cfw.guide/dumping-games), as you would a physical copy.
+If for whatever reason you can't download your digital copy through Cemu, fall back to following the [dumping guide](https://cemu.cfw.guide/dumping-games), as you would a physical copy.
 
 # Optimization and quick setup for vanilla BOTW
 
