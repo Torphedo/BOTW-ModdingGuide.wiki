@@ -53,4 +53,7 @@ Open a command prompt anywhere (if you don't know how, just type cmd into Window
 ## Setting up Filepaths
 Copy both folders at `sd:\switch\nxdumptool\RomFS` to somewhere on your PC. Make sure you don't put them in a OneDrive folder, or else BCML won't be able to read them. Now open BCML, and proceed until it asks you for filepaths. Enable the `Use Switch mode` box, then set the `Merged Export Directory` to `sd:\atmosphere\contents`, so that BCML will automatically send your mods to the SD card. Set the `Base+Update Directory` to wherever you copied the `The Legend of Zelda_ Breath of the Wild v786432 (01007EF00011E800) (UPD)` folder, and the DLC to wherever you copied the DLC folder. Select a language, then hit save. If every box has a checkmark and it won't let you save your settings, copy down all the filepaths in Notepad, reboot BCML, and input them again. For reference, this is my settings screen:
 
-[insert image]
+![2021-12-31 05_30_42-](https://user-images.githubusercontent.com/73564623/147818485-f407092e-f05e-40e0-badb-d7e2a155c247.png)
+
+## Installing Mods
+Download any `.bnp` mods you want, then press the `+` button in the bottom right, hit `Browse` and select the mods. Make sure your SD card is connected, then install them. BCML should automatically install it to your Switch. Boot into Atmosphere, and play BOTW. 
