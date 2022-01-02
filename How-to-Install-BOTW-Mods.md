@@ -1,3 +1,5 @@
+## This guide is up to date as of January 1, 2022.
+
 Prerequisites:
 
 -64-bit PC
