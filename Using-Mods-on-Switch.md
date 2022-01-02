@@ -1,4 +1,4 @@
-Guide up-to-date as of: December 31 2021
+## This guide is up to date as of January 1, 2022.
 
 
 Requirements:
