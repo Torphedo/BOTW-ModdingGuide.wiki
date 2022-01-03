@@ -10,7 +10,12 @@ Physical or Digital copy of BOTW for Switch
 
 
 The first step to using BCML for Switch is to dump all of BOTW's files. Long story short, BCML mods only ship parts of most files, which BCML then uses the original game's files to reconstruct. This cuts file size ***tremendously***, and helps mods not break each other. For simplicity, I'm going to assume you already have a homebrewed Switch. If you don't, I recommend [this tutorial](https://switch.homebrew.guide/) or [this tutorial](https://gamebanana.com/tuts/13767).
-If your Switch is already hacked, skip to this section.
+If your Switch is already hacked, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Installing-Second-Wind-for-Nintendo-Switch#dumping-the-romfs) section.
+
+First, you need to check if your Switch can be homebrewed. If you bought your Switch before July 2018, it can probably be hacked. If you're not sure, put your Switch's serial number into [this](https://damota.me/ssnc/checker/) tool to check.
+For those of you who do have a hackable Switch, you'll need a [jig](https://www.amazon.com/dp/B07J9JJRRG), a USB-C cable, and a microSD card if you don't already have one. It's technically possible to hack your Switch without a jig, but it's risky, and it's possible to brick the console by bridging the wrong pins. Finally, before you start, you'll need to download [TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI/releases).
+
+Plug your Switch into your PC using a USB-C cable, then shut it down. Insert the jig into the right Joy-Con rail, until it won't go any further. Hold down `Volume +` and `POWER` for a second or 2, and open TegraRcMGUI
 
 # Dumping the romFS
 
