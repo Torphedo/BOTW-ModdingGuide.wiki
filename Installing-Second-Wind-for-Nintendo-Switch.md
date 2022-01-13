@@ -1,18 +1,24 @@
-### This guide is not finished yet!
+## This guide is up to date as of January 12, 2022.
 
-The first step to using BCML for Switch is to dump all of BOTW's files. Long story short, BCML mods only ship parts of most files, which BCML then uses the original game's files to reconstruct. This cuts file size ***tremendously***, and helps mods not break each other. For simplicity, I'm going to assume you already have a homebrewed Switch. If you don't, I recommend [this tutorial](https://switch.homebrew.guide/) or [this tutorial](https://gamebanana.com/tuts/13767).
-If your Switch is already hacked, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Installing-Second-Wind-for-Nintendo-Switch#dumping-the-romfs) section.
 
-First, you need to check if your Switch can be homebrewed. If you bought your Switch before July 2018, it can probably be hacked. If you're not sure, put your Switch's serial number into [this](https://damota.me/ssnc/checker/) tool to check.
-For those of you who do have a hackable Switch, you'll need a [jig](https://www.amazon.com/dp/B07J9JJRRG), a USB-C cable, and a microSD card if you don't already have one. It's technically possible to hack your Switch without a jig, but it's risky, and it's possible to brick the console by bridging the wrong pins. Finally, before you start, you'll need to download [TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI/releases).
+Requirements:
 
-Plug your Switch into your PC using a USB-C cable, then shut it down. Insert the jig into the right Joy-Con rail, until it won't go any further. Hold down `Volume +` and `POWER` for a second or 2, and open TegraRcMGUI. Go into the `Tools` tab, and click the USB icon. This will allow you to access the Switch's SD card from Windows, as if it was a USB drive. Download [Hekate](https://github.com/CTCaer/hekate/releases/download/v5.6.5/hekate_ctcaer_5.6.5_Nyx_1.1.1.zip), then copy everything in the zip file onto the SD card, so that the `.bin` file is next to the `Nintendo` folder. Now copy that `.bin` file to anywhere on your PC, so you can find it later.
+Homebrewed Switch
+
+Physical or Digital copy of BOTW for Switch
+
+
+Hey, everyone! This guide will show you how to install the Second Wind mod onto your Switch. For simplicity, I'm going to assume you already have a homebrewed Switch. If you don't, I recommend [this tutorial](https://switch.homebrew.guide/) or [this tutorial](https://gamebanana.com/tuts/13767). 
+
+Firstly, the BNP file on the [Second Wind GitHub](https://github.com/CEObrainz/Second-Wind-Switch/releases) can't just be used as-is or extracted onto the SD card and loaded. For copyright and filesize reasons, the mod has been stripped of as many game assets as possible, so trying to use it this way will just crash the game, because the mod contains only the modified files. To create a full copy of the mod that can be loaded into the game, you need to use BCML.
+
+The first step to using BCML for Switch is to dump the `romFS` of the game, which is a fancy way of saying "all of the game's decrypted files". Since the mod only includes edited files, BCML needs a copy of the regular game to create a usable copy.
 
 # Dumping the romFS
 
-Download the latest `Lockpick_RCM.bin` from [GitHub](https://github.com/shchmue/Lockpick_RCM/releases). Either place it on your SD card at `bootloader\payloads` then select it in Hekate's payloads menu, or inject it with a tool like TegraRcmGUI (like you would the Hekate payload). Press `POWER` to select the `Dump from SysNAND` option. Reboot to Hekate, or reboot to RCM and inject Hekate.     
+Download the latest `Lockpick_RCM.bin` from [GitHub](https://github.com/shchmue/Lockpick_RCM/releases). Either place it on your SD card at `bootloader\payloads` then select it in Hekate's payloads menu, or inject it with a tool like TegraRcmGUI (like you would the Hekate payload). Press `POWER` to select the `Dump from SysNAND` option. Reboot to Hekate, or reboot to RCM and inject Hekate.  
 
-Download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.14/nxdumptool.nro) and place the NRO file in the `switch\` folder on your SD card. Boot Breath of the Wild, then Hold R after you select your profile, which should load the homebrew menu. Select NXDumpTool in the list, and hit A to launch it.
+Download [NXDumpTool](https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.14/nxdumptool.nro) and place the NRO file in the `switch\` folder on your SD card. Boot the Switch back into CFW, then Boot Breath of the Wild and hold R after you select your profile. This should load the homebrew menu. Select NXDumpTool in the list, and hit A to launch it.
 
 ### Dumping a physical copy
 Put in the cartridge, then select `Dump gamecard content` in NXDumpTool and go down to `RomFS options`. Go down to `Use update/DLC`, and select the `01007EF00011E800 v786432 (0.0.12.0) (UPD)` option.
@@ -53,4 +59,4 @@ Copy both folders at `sd:\switch\nxdumptool\RomFS` to somewhere on your PC. Make
 ![2021-12-31 05_30_42-](https://user-images.githubusercontent.com/73564623/147818485-f407092e-f05e-40e0-badb-d7e2a155c247.png)
 
 ## Installing Mods
-Download any `.bnp` mods you want, then press the `+` button in the bottom right, hit `Browse` and select the mods. Make sure your SD card is connected, then install them. BCML should automatically install it to your Switch. Boot into Atmosphere, and play BOTW. 
+Download the BNP file from the [Second Wind GitHub](https://github.com/CEObrainz/Second-Wind-Switch/releases). Press the `+` button in the bottom right of BCML, hit `Browse`, and select the BNP file. Make sure your SD card is connected, then install them. BCML should automatically install it to your Switch. Boot into Atmosphere, and start playing the mod!
