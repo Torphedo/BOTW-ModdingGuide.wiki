@@ -159,7 +159,7 @@ Some mods conflict with Second Wind, and you can find a list of common conflicts
 ### FAQ
 
 Q: Is this available for Switch?      
-A: No, but a port is planned when the current goals are done. (This will be a long ways off)
+A: Yes!
 
 Q: Is this available in my language?          
 A: No, but translations are planned for the same time as Switch porting. You can still use the mod in any game language, but the text for Second Wind's items will remain in English.
