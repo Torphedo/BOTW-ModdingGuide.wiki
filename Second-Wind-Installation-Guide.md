@@ -141,7 +141,7 @@ Wii U home menu, and launch BOTW. The mods should be loaded automatically.
 
 # Important Info About Second Wind
 
-Now that you're all set up with BCML, download and install the 2 Second Wind BNP files from [this page](https://github.com/CEObrainz/Second-Wind/releases). (Install the BNPs by pressing the `+` in the bottom right of BCML, then pressing `Browse` and selecting the 2 BNPs you downloaded)
+Now that you're all set up with BCML, download and install the Second Wind BNP file from [this page](https://github.com/CEObrainz/Second-Wind/releases). (Install the BNPs by pressing the `+` in the bottom right of BCML, then pressing `Browse` and selecting the 2 BNPs you downloaded)
 
 ### Blood Moons
 
