@@ -1,10 +1,3 @@
-Requirements:
-
-Homebrewed Switch
-
-Physical or Digital copy of BOTW for Switch
-
-
 Hey, everyone! This guide will show you how to install the Second Wind mod in the Yuzu emulator. For simplicity, I'm going to assume you already have BOTW running in Yuzu, with update 1.6.0 and DLC 3.0. If you don't, follow [this tutorial](https://yuzu-emu.org/help/quickstart/) to get set up.
 
 Firstly, the BNP file on the [Second Wind GitHub](https://github.com/CEObrainz/Second-Wind-Switch/releases) can't just be used as-is or extracted into the Yuzu mods folder. For copyright and filesize reasons, the mod has been stripped of as many game assets as possible, so trying to use it like that will just crash the game, since the mod contains only modified files. To create a full copy of the mod that can be loaded into the game, you'll need to use BCML.
