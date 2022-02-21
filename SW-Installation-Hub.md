@@ -1,4 +1,4 @@
-Welcome Second Wind Installation Guide! This page has everything needed to get the mod running on any platform.
+Welcome to the Second Wind Installation Guide! This page has everything needed to get the mod running on any platform.
 
 Guides:
 
