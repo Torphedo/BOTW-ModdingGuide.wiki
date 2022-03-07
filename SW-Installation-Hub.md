@@ -4,4 +4,4 @@ Guides:
 
 - [Wii U Console/Cemu emulator](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Second-Wind-Installation-Guide)
 - [Switch Console](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Installing-Second-Wind-for-Nintendo-Switch)
-- [Yuzu (Switch emulator)](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Installing-Second-Wind-for-Nintendo-Switch)
+- [Yuzu (Switch emulator)](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Installing-Second-Wind-for-Yuzu)
