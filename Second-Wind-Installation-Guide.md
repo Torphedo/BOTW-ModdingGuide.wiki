@@ -8,6 +8,8 @@ Prerequisites:
 
 -Physical or Digital copy of BOTW for Wii U
 
+-Copy of the DLC (Expansion Pass)
+
 # Cemu & Controller Setup
 
 If your PC can't run Cemu, skip to [this](https://github.com/Torphedo/BOTW-ModdingGuide/wiki/Second-Wind-Installation-Guide#modding-on-wii-u) section, and follow the Wii U console instructions.
